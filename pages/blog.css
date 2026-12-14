@@ -14,14 +14,16 @@ body {
   margin: 0;
   color: var(--blog-ink);
   font: 16px/1.85 "KaiTi", "STKaiti", "华文楷体", "楷体", serif;
-  background: #f5f9fc url("https://w.wallhaven.cc/full/5y/wallhaven-5yp5v8.jpg") center top / cover fixed no-repeat;
+  background-color: #f5f9fc;
+  background-image:
+    linear-gradient(rgba(255,255,255,.18), rgba(245,249,252,.58)),
+    url("https://w.wallhaven.cc/full/5y/wallhaven-5yp5v8.jpg");
+  background-position: center top;
+  background-size: cover;
+  background-attachment: fixed;
 }
 body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  background: linear-gradient(180deg, rgba(255,255,255,.18), #f5f9fc 48%, #f5f9fc);
+  display: none;
 }
 a { color: #5c88aa; }
 a:hover { color: #e58ca6; }
