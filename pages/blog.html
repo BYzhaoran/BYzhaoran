@@ -1,57 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Zhaoran 的工程笔记与博客。" />
-  <title>Zhaoran | Blog</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Source+Han+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="blog.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="夜航实验室的工程笔记，记录机器人、控制、视觉与嵌入式系统。">
+  <meta name="theme-color" content="#100e19">
+  <title>工程笔记 · 夜航实验室</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/lab-mark.svg">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="blog.css">
+  <script src="../script.js" defer></script>
+  <script src="blog.js" defer></script>
 </head>
-<body>
-  <main class="blog-shell">
-    <nav class="blog-nav" aria-label="博客导航">
-      <a class="blog-brand" href="../index.html"><span class="blog-brand-mark">Z</span><span>Zhaoran</span></a>
-      <div class="blog-nav-links"><a href="../index.html">首页</a><a href="#posts">文章</a></div>
-    </nav>
-
-    <div class="blog-layout">
-      <aside class="blog-sidebar">
-        <section class="blog-profile">
-          <div class="blog-avatar-row"><img src="../assets/avator.jpg" alt="Zhaoran" width="380" height="380" /></div>
-          <h2>你好，我是 Zhaoran</h2>
-          <p>机器人与具身智能方向的工程实践者，记录从数据到硬件的完整链路。</p>
-          <div class="blog-stats"><a href="#posts"><strong id="post-count-sidebar">--</strong><span>笔记</span></a><a href="../index.html#home-content"><strong>6</strong><span>项目</span></a><a href="#posts"><strong>60+</strong><span>论文</span></a></div>
-        </section>
-        <nav class="blog-side-nav" aria-label="博客栏目">
-          <p>MENU</p>
-          <a href="../index.html">首页</a>
-          <a href="#posts">文章索引</a>
-          <a href="#posts">工程笔记</a>
-        </nav>
-        <p class="blog-side-note">正在研究视觉条件策略、动作表示和机器人任务的失败恢复。</p>
-      </aside>
-
-      <div class="blog-main">
-        <header class="blog-intro">
-          <div>
-            <p class="eyebrow">Engineering Notes / Posts</p>
-            <h1>把想法写成<br />可以复盘的记录。</h1>
-            <p>这里的每一篇文章都直接来自工程笔记目录，按日期整理，记录机器人、控制、视觉与嵌入式系统里的实践过程。</p>
-          </div>
-          <aside class="blog-index-note"><strong><span id="post-count-label">--</span></strong><span>篇记录来自<br /><code>docs/posts</code></span></aside>
-        </header>
-
-        <section id="posts" class="post-stream" aria-live="polite">
-          <p class="post-empty">正在读取工程笔记……</p>
-        </section>
-        <footer class="blog-footer">Source: <code>docs/posts</code> · Markdown rendered in the browser</footer>
-      </div>
+<body id="top">
+  <a class="skip-link" href="#posts">跳到文章列表</a>
+  <header class="site-header">
+    <div class="shell nav-shell">
+      <a class="brand" href="../index.html"><img src="../assets/lab-mark.svg" alt="" width="40" height="40"><span>BYzhaoran<small>AFTERHOURS LAB</small></span></a>
+      <nav class="nav-links" aria-label="主导航"><a href="../index.html#episodes">专题</a><a href="../index.html#projects">项目</a><a href="../index.html#learning">学习</a><a href="#top" aria-current="page">博客</a></nav>
+      <a class="nav-contact" href="../index.html#contact">联络 <span aria-hidden="true">↗</span></a>
     </div>
+  </header>
+  <main class="shell">
+    <header class="archive-hero panel">
+      <img src="../assets/night-district.jpg" alt="" width="1280" height="640" fetchpriority="high">
+      <div class="archive-hero-content">
+        <a class="text-link" href="../index.html">← 返回实验室</a>
+        <p class="index-label mono"><span>✦</span> / ENGINEERING NOTES</p>
+        <h1>工程笔记<span class="heading-star" aria-hidden="true">✦</span></h1>
+        <p class="archive-lead">把想法写成可以复盘的记录。<br>机器人、控制、视觉与嵌入式系统的工程实践。</p>
+      </div>
+      <div class="archive-mark mono" aria-hidden="true">夜航 <span>//</span> FILE ARCHIVE</div>
+    </header>
+    <section class="section archive" aria-labelledby="posts-title">
+      <div class="section-head">
+        <div><p class="index-label mono"><span>01</span> / ARCHIVE INDEX</p><h2 id="posts-title">文章索引</h2></div>
+        <span id="post-count" class="card-label mono" role="status"></span>
+      </div>
+      <div class="archive-tools panel" id="archive-tools" hidden>
+        <label class="search-field"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5"/></svg><span class="visually-hidden">搜索笔记</span><input id="post-search" type="search" placeholder="搜索标题、正文或关键词…" autocomplete="off"></label>
+        <div id="category-filters" class="category-filters" role="group" aria-label="按分类筛选"></div>
+      </div>
+      <p class="archive-message" id="post-message" role="status">正在读取工程笔记…</p>
+      <div class="post-stream" id="posts"></div>
+      <noscript><p>启用 JavaScript 可以在这里搜索和阅读；也可以直接查看 <a class="text-link" href="../docs/posts/index.json">原始文章索引</a>。</p></noscript>
+    </section>
   </main>
-
-  <script src="blog.js"></script>
+  <footer class="shell site-footer"><span>© <span id="year">2026</span> BYzhaoran · Afterhours Lab</span><div><a href="../assets/LAB-CREDITS.md">素材来源</a><a href="#top">返回顶部 ↑</a></div></footer>
 </body>
 </html>

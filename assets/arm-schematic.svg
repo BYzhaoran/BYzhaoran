@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="410" viewBox="0 0 720 410" fill="none">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#997ec4" stroke-opacity=".16"/></pattern>
+    <radialGradient id="field" cx=".57" cy=".53" r=".66"><stop stop-color="#442b62"/><stop offset="1" stop-color="#181328"/></radialGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#985995"/><stop offset=".58" stop-color="#493667"/><stop offset="1" stop-color="#271c41"/></linearGradient>
+  </defs>
+  <path fill="url(#field)" d="M0 0h720v410H0z"/>
+  <path fill="url(#grid)" d="M0 0h720v410H0z"/>
+  <g stroke="#c7a4e8" opacity=".36">
+    <circle cx="368" cy="214" r="145"/><circle cx="368" cy="214" r="161" stroke-dasharray="2 8"/>
+    <path d="M368 46v22m0 292v22M197 214h25m293 0h24M48 72h108l55 55m285 159 61 58h114M69 317h87l43-38M553 87h102M577 97h78"/>
+    <path d="M60 114v-13h13m580 222h13v-13M64 362h89m394-18h124"/>
+  </g>
+  <g stroke="#f4bbeb" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#302548" d="m216 337 28-27h131l29 27v15H216z"/><path fill="#534069" d="m216 337 28-27h131l29 27z"/>
+    <path stroke="#a183b8" d="M237 344h142m-126-24h111"/>
+    <path fill="url(#steel)" d="m270 309 8-31 34-18 38 17 12 32z"/>
+    <path fill="url(#steel)" d="m287 271 19-94 57 11-29 88z"/>
+    <path stroke="#e8a9d9" d="m303 249 10-50 31 6-17 49z" fill="#302445"/>
+    <path fill="url(#steel)" d="m321 150 95-64 36 26-94 85z"/>
+    <path stroke="#a9baf5" d="m350 158 68-48 13 9-69 59"/>
+    <path fill="url(#steel)" d="m436 96 62 47-17 25-65-37z"/>
+    <path d="m427 118 56 37"/>
+    <circle cx="317" cy="271" r="27" fill="#49345d"/><circle cx="317" cy="271" r="16" fill="#221a34"/>
+    <circle cx="334" cy="174" r="31" fill="#5b416e"/><circle cx="334" cy="174" r="20" fill="#252039"/>
+    <circle cx="432" cy="108" r="23" fill="#624570"/><circle cx="432" cy="108" r="12" fill="#2f2548"/>
+    <path fill="#604773" d="m486 143 25 15 2 16-14 11-23-15z"/>
+    <path fill="#402d58" d="m508 171 18 9 3 13-8 11-6-4 2-9-15-7m2-3 4 19-7 11-10 1-2-7 7-7-4-14"/>
+    <path d="M307 271h20m7-106v18m-9-9h18m89-72v12" stroke="#cbe5ff"/>
+  </g>
+  <ellipse cx="513" cy="241" rx="56" ry="12" stroke="#a8d8ff" stroke-dasharray="3 5" opacity=".7"/>
+  <path d="m492 216-12 22m43-25 11 25m-21-18v23" stroke="#b8dcff" stroke-dasharray="2 4" opacity=".8"/>
+  <g font-family="monospace" font-size="10" fill="#d4b8ef" letter-spacing="2">
+    <text x="50" y="97">KINEMATICS</text><text x="550" y="78">JOINT_03</text><text x="548" y="360">END EFFECTOR</text><text x="66" y="354">FIG 01</text>
+  </g>
+  <path d="M182 148v16m-8-8h16m376 57v14m-7-7h14" stroke="#e6ade7" stroke-linecap="round"/>
+</svg>
