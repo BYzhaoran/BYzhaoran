@@ -141,7 +141,18 @@
     info.append(metadata, node('h2', title), node('span', summary, 'post-summary'));
     const action = node('span', null, 'post-action');
     action.setAttribute('aria-hidden', 'true');
-    header.append(number, info, action);
+    if (typeof meta.cover === 'string' && /^[a-z0-9-]+\.webp$/i.test(meta.cover)) {
+      const cover = node('img', null, 'post-cover');
+      cover.src = new URL('../assets/' + meta.cover, location.href);
+      cover.alt = '';
+      cover.width = 175;
+      cover.height = 108;
+      cover.loading = 'lazy';
+      header.append(cover);
+    } else {
+      header.append(number);
+    }
+    header.append(info, action);
     const content = node('div', null, 'post-body');
     content.append(renderMarkdown(body, source));
     const direct = node('a', '本文直达链接', 'post-source');
