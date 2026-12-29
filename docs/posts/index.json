@@ -1,5 +1,11 @@
 [
   {
+    "file": "ai-after-2027.md",
+    "date": "2026-12-29",
+    "category": "Blog",
+    "cover": "sakura-robot.webp"
+  },
+  {
     "file": "Full_stack.md",
     "date": "2026-04-14",
     "category": "Engineering Notes",
@@ -9,6 +15,6 @@
     "file": "我的第一篇-Markdown-博客.md",
     "date": "2026-04-01",
     "category": "Blog",
-    "cover": "sakura-portrait.webp"
+    "cover": "sakura-school.webp"
   }
 ]
